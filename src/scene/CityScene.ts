@@ -22,8 +22,8 @@ export class CityScene {
     }
 
     async init() {
-        this.scene.fog = new THREE.FogExp2(0xb0d12, 0.008);
-        this.scene.add(this.root);
+        // this.scene.fog = new THREE.FogExp2(0xb0d12, 0.008);
+        // this.scene.add(this.root);
 
         const lightSys = new LightSystem(this.app);
         const skySys = new SkySystem(this.app);
@@ -39,6 +39,23 @@ export class CityScene {
         this.systems.push(cameraSys, lightSys, skySys, terrainSys, roadSys, noteSys);
 
         this.app.debug.attachSceneHelpers(this.camera);
+
+
+
+        const house = this.app.resources.getModel("house")!;
+        for (let i = -5; i < 5; i++) {
+            for (let j = -5; j < 5; j++) {
+                const houseScene = house.scene.clone();
+
+                const housePosition = new THREE.Vector3(i * 13, 0, j * 13);
+                housePosition.y = terrainSys.sampleHeight(housePosition.x, housePosition.z)
+                houseScene.position.x = housePosition.x;
+                houseScene.position.y = housePosition.y;
+                houseScene.position.z = housePosition.z;
+                this.app.scene.add(houseScene);
+            }
+
+        }
     }
 
     update(dt: number, t: number) {

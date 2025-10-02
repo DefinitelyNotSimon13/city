@@ -1,0 +1,11 @@
+Model Information:
+* title:	House gltf
+* source:	https://sketchfab.com/3d-models/house-gltf-9ae0a10ca5f04625b5f45bba7cf46750
+* author:	jeneeshjaisonk (https://sketchfab.com/jeneeshjaisonk)
+
+Model License:
+* license type:	CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+* requirements:	Author must be credited. Commercial use is allowed.
+
+If you use this 3D model in your project be sure to copy paste this credit wherever you share it:
+This work is based on "House gltf" (https://sketchfab.com/3d-models/house-gltf-9ae0a10ca5f04625b5f45bba7cf46750) by jeneeshjaisonk (https://sketchfab.com/jeneeshjaisonk) licensed under CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)

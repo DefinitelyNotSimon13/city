@@ -1,6 +1,6 @@
 {
     "models": {
-
+        "house": "/src/assets/models/house/scene.gltf"
     },
     "textures": {
         "terrain_albedo": "/src/assets/textures/terrain/albedo.png",
