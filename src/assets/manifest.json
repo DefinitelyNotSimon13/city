@@ -1,0 +1,13 @@
+{
+    "models": {
+
+    },
+    "textures": {
+        "terrain_albedo": "/src/assets/textures/terrain/albedo.png",
+        "terrain_normal": "/src/assets/textures/terrain/normal.png",
+        "terrain_height": "/src/assets/textures/terrain/height.png"
+    },
+    "data": {
+
+    }
+}
